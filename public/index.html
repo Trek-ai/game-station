@@ -221,6 +221,8 @@
     .hero { padding: 48px 20px 36px; }
     .hero-stats { gap: 22px; }
   }
+  .cover-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+  .empty { grid-column: 1 / -1; padding: 48px 20px; text-align: center; color: var(--text-faint); font-size: 14px; }
 </style>
 </head>
 <body>
@@ -254,7 +256,7 @@
   <h1>把想玩的游戏<br><span class="hl">一次收齐，离线畅玩</span></h1>
   <p class="hero-sub">精选学习版游戏资源库，封面 + 简介一目了然，点进去即得夸克 / 百度网盘链接。本站仅作资源索引与学习交流。</p>
   <div class="hero-stats">
-    <div class="stat"><b>128</b><span>收录游戏</span></div>
+    <div class="stat"><b id="statTotal">0</b><span>收录游戏</span></div>
     <div class="stat"><b>42</b><span>本周更新</span></div>
     <div class="stat"><b>0</b><span>强制弹窗</span></div>
   </div>
@@ -288,130 +290,167 @@
 </div>
 
 <script>
-const GAMES = [
-  { id: 1, title: "艾尔登法环", name: "艾尔登法环", version: "v1.12", category: "角色扮演", desc: "开放世界魂系巨作，褪色者踏上破碎的交界地，挑战半神、夺回艾尔登法环。", hot: true, cover: ["#1a2f2a", "#0f7a5c"], badge: "热门",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 2, title: "荒野大镖客2", name: "荒野大镖客：救赎 2", version: "Build 1436.28", category: "动作", desc: "西部题材开放世界，扮演亚瑟·摩根，在时代洪流中挣扎求生。", hot: true, cover: ["#2a1c10", "#8a5a2b"], badge: "热门",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 3, title: "赛博朋克2077", name: "赛博朋克 2077", version: "v2.13", category: "角色扮演", desc: "夜之城雇佣兵 V 的传奇，赛博义体与叙事交织的开放世界。", hot: true, cover: ["#2a1a2f", "#b13dff"], badge: "热门",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 4, title: "文明6", name: "文明 VI 典藏版", version: "含全DLC", category: "策略", desc: "从石器时代到信息时代，建立经得起时间考验的文明。", hot: true, cover: ["#1a2430", "#3d6db5"], badge: "热门",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 5, title: "星露谷物语", name: "星露谷物语", version: "v1.6.9", category: "模拟", desc: "接手祖父的农场，种田、钓鱼、交朋友，过自己的田园生活。", hot: false, cover: ["#222b18", "#7fb52b"], badge: "经典",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 6, title: "只狼", name: "只狼：影逝二度", version: "v1.06", category: "动作", desc: "战国时代的忍者复仇，拼刀与处决之间的极致动作体验。", hot: false, cover: ["#2a1414", "#c93a3a"], badge: "动作",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 7, title: "城市天际线", name: "城市：天际线 2", version: "v1.2.0", category: "模拟", desc: "从零规划一座现代都市，道路、水电、税收，样样都要操心。", hot: false, cover: ["#182230", "#2f9ad1"], badge: "经营",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 8, title: "双人成行", name: "双人成行", version: "v1.0.0", category: "动作", desc: "必须两人合作才能通关的冒险，考验默契的年度最佳游戏。", hot: false, cover: ["#2a1e12", "#e08a2b"], badge: "合作",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 9, title: "极乐迪斯科", name: "极乐迪斯科 最终剪辑版", version: "含DLC", category: "角色扮演", desc: "无战斗的侦探 RPG，用对话和选择揭开一场旧案的真相。", hot: false, cover: ["#241a2a", "#7a4db5"], badge: "剧情",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 10, title: "DOOM 永恒", name: "毁灭战士：永恒", version: "v1.0.9", category: "射击", desc: "快节奏第一人称射击，在恶魔军团中杀出一条血路。", hot: false, cover: ["#2a1010", "#e04a2b"], badge: "射击",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 11, title: "巫师3", name: "巫师3：狂猎 年度版", version: "v4.04", category: "角色扮演", desc: "杰洛特的寻女之旅，任务密度与剧情深度俱佳的开放世界。", hot: false, cover: ["#1c2a26", "#2e8f7a"], badge: "经典",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-  { id: 12, title: "杀戮尖塔", name: "杀戮尖塔", version: "v2.5", category: "策略", desc: "卡牌构筑 + roguelike，每局都是不同的爬塔之旅。", hot: false, cover: ["#1e2a1a", "#5a9a3a"], badge: "肉鸽",
-    dl: [ { name: "夸克网盘", meta: "解压密码: shiguang", url: "https://pan.quark.cn/s/XXXX" }, { name: "百度网盘", meta: "提取码: sg88", url: "https://pan.baidu.com/s/XXXX" } ] },
-];
+// P3：数据全部来自 /api/games，前台不写死任何游戏条目
+let games = [];
 
-function coverStyle(cover) {
-  const [c1, c2] = cover;
-  return "background: linear-gradient(135deg, " + c1 + " 0%, " + c2 + " 100%);";
-}
-function glowStyle(cover) {
-  const [c1, c2] = cover;
-  return "background: radial-gradient(circle at 30% 30%, " + c2 + "55, transparent 60%), linear-gradient(135deg, " + c1 + ", " + c2 + ");";
-}
-function cardHTML(g) {
-  const tags = [g.category, g.version, g.dl.length + " 网盘"];
-  return '<a class="card reveal" href="#" data-id="' + g.id + '">' +
-    '<div class="card-cover" style="' + coverStyle(g.cover) + '">' +
-    '<span class="cover-glow" style="' + glowStyle(g.cover) + '"></span>' +
-    '<span class="cover-title">' + g.title.slice(0,2) + '</span>' +
-    '<span class="card-badge">' + (g.badge || g.category) + '</span></div>' +
-    '<div class="card-body"><div class="card-title"><span>' + g.title + '</span><span class="version">' + g.version + '</span></div>' +
-    '<div class="card-desc">' + g.desc + '</div>' +
-    '<div class="card-meta">' + tags.map(function(t){ return '<span class="tag">' + t + '</span>'; }).join('') + '</div></div></a>';
-}
-function renderGrid(el, list) {
-  el.innerHTML = list.map(cardHTML).join('');
-}
 const hotGrid = document.getElementById('hotGrid');
 const allGrid = document.getElementById('allGrid');
 const filterHint = document.getElementById('filterHint');
 const searchInput = document.getElementById('searchInput');
+const statTotal = document.getElementById('statTotal');
+
+function norm(g) {
+  return {
+    id: g.id,
+    title: String(g.title || '').trim(),
+    name: String(g.name || g.title || '').trim(),
+    version: String(g.version || '').trim(),
+    category: String(g.category || '').trim(),
+    desc: String(g.desc || '').trim(),
+    badge: String(g.badge || '').trim(),
+    hot: !!g.hot,
+    cover: (Array.isArray(g.cover) && g.cover.length >= 2) ? g.cover : ['#1a1a1a', '#333333'],
+    coverImage: String(g.coverImage || '').trim(),
+    dl: Array.isArray(g.dl) ? g.dl : []
+  };
+}
+
+function coverStyle(cover) {
+  const [c1, c2] = cover;
+  return 'background: linear-gradient(135deg, ' + c1 + ' 0%, ' + c2 + ' 100%);';
+}
+function glowStyle(cover) {
+  const [c1, c2] = cover;
+  return 'background: radial-gradient(circle at 30% 30%, ' + c2 + '55, transparent 60%), linear-gradient(135deg, ' + c1 + ', ' + c2 + ');';
+}
+function coverInner(g) {
+  if (g.coverImage) {
+    return '<img class="cover-img" src="' + g.coverImage + '" alt="' + g.title + '">';
+  }
+  return '<span class="cover-glow" style="' + glowStyle(g.cover) + '"></span>' +
+    '<span class="cover-title">' + (g.title || '').slice(0, 2) + '</span>';
+}
+function cardHTML(g) {
+  const dlCount = (g.dl && g.dl.length) || 0;
+  const tags = [g.category, g.version, dlCount + ' 网盘'].filter(function (t) { return t; });
+  return '<a class="card reveal" href="#" data-id="' + g.id + '">' +
+    '<div class="card-cover" style="' + coverStyle(g.cover) + '">' +
+    coverInner(g) +
+    '<span class="card-badge">' + (g.badge || g.category || '') + '</span></div>' +
+    '<div class="card-body"><div class="card-title"><span>' + g.title + '</span><span class="version">' + g.version + '</span></div>' +
+    '<div class="card-desc">' + g.desc + '</div>' +
+    '<div class="card-meta">' + tags.map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '</div></div></a>';
+}
+function renderGrid(el, list, emptyMsg) {
+  if (!list.length) {
+    el.innerHTML = emptyMsg ? '<div class="empty">' + emptyMsg + '</div>' : '';
+    return;
+  }
+  el.innerHTML = list.map(cardHTML).join('');
+}
+
 function applyAll() {
   const kw = searchInput.value.trim().toLowerCase();
-  const filtered = GAMES.filter(function(g){ return !kw || g.title.toLowerCase().indexOf(kw) >= 0 || g.desc.toLowerCase().indexOf(kw) >= 0 || g.category.indexOf(kw) >= 0; });
-  renderGrid(allGrid, filtered);
-  filterHint.textContent = kw ? "「" + searchInput.value + "」共 " + filtered.length + " 款" : "共 " + GAMES.length + " 款";
+  const filtered = games.filter(function (g) {
+    return !kw || g.title.toLowerCase().indexOf(kw) >= 0 || g.desc.toLowerCase().indexOf(kw) >= 0 || g.category.toLowerCase().indexOf(kw) >= 0;
+  });
+  renderGrid(allGrid, filtered, kw ? '没有找到与「' + searchInput.value + '」匹配的游戏' : '暂无游戏数据');
+  filterHint.textContent = kw ? '「' + searchInput.value + '」共 ' + filtered.length + ' 款' : '共 ' + games.length + ' 款';
   observeReveals();
 }
-document.querySelectorAll('.drop a[data-filter]').forEach(function(a){
-  a.addEventListener('click', function(e){
+
+function render() {
+  renderGrid(hotGrid, games.filter(function (g) { return g.hot; }).slice(0, 4));
+  applyAll();
+  if (statTotal) statTotal.textContent = games.length;
+}
+
+async function loadGames() {
+  try {
+    const res = await fetch('/api/games');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const arr = await res.json();
+    games = (Array.isArray(arr) ? arr : []).map(norm);
+  } catch (e) {
+    console.error('加载游戏数据失败：', e);
+    games = [];
+    renderGrid(allGrid, [], '数据加载失败，请确认后端已启动（node server.js）');
+    filterHint.textContent = '数据加载失败';
+    return;
+  }
+  render();
+}
+
+// 分类筛选
+document.querySelectorAll('.drop a[data-filter]').forEach(function (a) {
+  a.addEventListener('click', function (e) {
     e.preventDefault();
     const cat = a.dataset.filter;
-    const filtered = GAMES.filter(function(g){ return g.category === cat; });
-    renderGrid(allGrid, filtered);
-    filterHint.textContent = "分类「" + cat + "」共 " + filtered.length + " 款";
+    const filtered = games.filter(function (g) { return g.category === cat; });
+    renderGrid(allGrid, filtered, '分类「' + cat + '」暂无游戏');
+    filterHint.textContent = '分类「' + cat + '」共 ' + filtered.length + ' 款';
     document.getElementById('all').scrollIntoView({ behavior: 'smooth' });
+    observeReveals();
   });
 });
 searchInput.addEventListener('input', applyAll);
 
+// 详情弹层
 const backdrop = document.getElementById('modalBackdrop');
 const modalHero = document.getElementById('modalHero');
-const modalHeroTitle = document.getElementById('modalHeroTitle');
 const modalTitle = document.getElementById('modalTitle');
 const modalDesc = document.getElementById('modalDesc');
 const modalDl = document.getElementById('modalDl');
 const modalClose = document.getElementById('modalClose');
 
 function openModal(id) {
-  const g = GAMES.find(function(x){ return x.id === id; });
+  const g = games.find(function (x) { return String(x.id) === String(id); });
   if (!g) return;
   modalHero.style.cssText = coverStyle(g.cover);
-  modalHeroTitle.textContent = g.title.slice(0,2);
-  modalTitle.textContent = g.name;
+  if (g.coverImage) {
+    modalHero.innerHTML = '<img class="cover-img" src="' + g.coverImage + '" alt="' + g.title + '">';
+  } else {
+    modalHero.innerHTML = '<span class="cover-glow" style="' + glowStyle(g.cover) + '"></span><span>' + (g.title || '').slice(0, 2) + '</span>';
+  }
+  modalTitle.textContent = g.name || g.title;
   modalDesc.textContent = g.desc;
-  modalDl.innerHTML = g.dl.map(function(d, i){
-    return '<div class="dl-group"><div class="dl-label">下载方式 ' + (i+1) + '</div>' +
-      '<div class="dl-row"><div class="dl-info"><div class="name">' + d.name + '</div><div class="meta">' + d.meta + '</div></div>' +
-      '<a class="dl-btn ' + (i === 0 ? 'primary' : '') + '" href="' + d.url + '" target="_blank" rel="noopener">前往下载</a></div></div>';
+  modalDl.innerHTML = (g.dl || []).map(function (d, i) {
+    return '<div class="dl-group"><div class="dl-label">下载方式 ' + (i + 1) + '</div>' +
+      '<div class="dl-row"><div class="dl-info"><div class="name">' + (d.name || '') + '</div><div class="meta">' + (d.meta || '') + '</div></div>' +
+      '<a class="dl-btn ' + (i === 0 ? 'primary' : '') + '" href="' + (d.url || '#') + '" target="_blank" rel="noopener">前往下载</a></div></div>';
   }).join('');
   backdrop.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
 
-document.addEventListener('click', function(e){
+document.addEventListener('click', function (e) {
   const card = e.target.closest('.card[data-id]');
-  if (card) { e.preventDefault(); openModal(Number(card.dataset.id)); }
+  if (card) { e.preventDefault(); openModal(card.dataset.id); }
 });
-modalClose.addEventListener('click', function(){
+modalClose.addEventListener('click', function () {
   backdrop.classList.remove('open'); document.body.style.overflow = '';
 });
-backdrop.addEventListener('click', function(e){
+backdrop.addEventListener('click', function (e) {
   if (e.target === backdrop) { backdrop.classList.remove('open'); document.body.style.overflow = ''; }
 });
-document.addEventListener('keydown', function(e){
+document.addEventListener('keydown', function (e) {
   if (e.key === 'Escape' && backdrop.classList.contains('open')) {
     backdrop.classList.remove('open'); document.body.style.overflow = '';
   }
 });
 
-const observer = new IntersectionObserver(function(entries){
-  entries.forEach(function(en){
+// 滚动渐显
+const observer = new IntersectionObserver(function (entries) {
+  entries.forEach(function (en) {
     if (en.isIntersecting) { en.target.classList.add('visible'); observer.unobserve(en.target); }
   });
 }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
 function observeReveals() {
-  document.querySelectorAll('.card.reveal:not(.visible)').forEach(function(el){ observer.observe(el); });
+  document.querySelectorAll('.card.reveal:not(.visible)').forEach(function (el) { observer.observe(el); });
 }
 
-renderGrid(hotGrid, GAMES.filter(function(g){ return g.hot; }).slice(0, 4));
-applyAll();
+loadGames();
 </script>
 </body>
 </html>

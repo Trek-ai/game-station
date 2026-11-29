@@ -1,11 +1,11 @@
 # 拾光游戏站 · 交接文档
 
 更新时间：2026-11-29
-当前进度：P0 + P1 + P2 已完成；P3 / P4 / P5 未开始。
+当前进度：P0–P3 已完成；P4（浏览器联调验证）/ P5（部署）未开始。
 
 ## 一句话现状
 前后端一体的游戏资源站。后端是 Node 原生 HTTP 服务（零 npm 依赖），
-前台是已有的暗黑卡片原型（数据仍写死，P3 再改成读 API），
+前台已改为从 /api/games 拉数据动态渲染（保留暗黑卡片、滚动渐显、搜索、分类筛选、详情弹层），
 管理后台已可登录并增删改游戏 + 上传封面。
 
 ## 运行方式
@@ -17,7 +17,7 @@
 
 ## 目录
 - server.js：后端（静态托管 + API + 封面上传）
-- public/index.html：前台原型（P3 才接 API）
+- public/index.html：前台（已接 /api/games 动态渲染）
 - public/admin.html：管理后台（P2 完成）
 - data/games.json：游戏数据（gitignore，server 自动生成）
 - data/config.json：管理口令（gitignore，server 自动生成）
@@ -59,13 +59,12 @@ dl（网盘数组，每项 name / url / meta）
 - P0：初始化（计划书 + 前端原型 + gitignore）
 - P1：后端骨架（端口 4510，托管 / 与 /admin 与 /api/games 与 /covers）
 - P2：管理后台（口令登录 + 增删改 + 封面上传 + 数据持久化）
+- P3：前台接 API（删除写死 GAMES 数组，fetch /api/games 渲染，保留全部交互与封面渐变/图片逻辑）
 
-## 下一步（P3）
-把 public/index.html 改成从 GET /api/games 拉数据渲染：
-- 删掉写死的 GAMES 数组，改为 fetch 拉取
-- 卡片 / 详情弹层 / 搜索 / 分类筛选逻辑保留
-- coverImage 有值时用图片，否则用 cover 渐变色
-- 完成后 P4 用浏览器逐项验证，P5 写 README + 花生壳部署
-
-## 给新窗口的提示词（P3，直接复制）
-见文件末尾。
+## 下一步（P4）
+用浏览器逐项验证前台（dsh-browser-cdp）：
+- 打开 http://127.0.0.1:4510/ 确认列表来自 /api/games、数量与接口一致
+- 逐项点验：搜索、分类筛选、详情弹层、关闭弹层、滚动渐显
+- 封面规则：无 coverImage 显示 cover 渐变，有 coverImage 显示图片
+- 后台增删改 / 封面上传后，前台刷新能同步
+完成后 P5 写 README + 花生壳部署。
