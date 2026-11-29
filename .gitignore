@@ -12,3 +12,6 @@ tmp/
 *.png
 *.jpg
 *.jpeg
+
+# 管理口令配置（server.js 会自动生成，含默认口令）
+data/config.json
