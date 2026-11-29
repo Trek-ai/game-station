@@ -39,6 +39,8 @@ const SEED_GAMES = [
     category: '角色扮演',
     desc: '开放世界魂系巨作，褪色者踏上破碎的交界地，挑战半神、夺回艾尔登法环。',
     cover: ['#1a2f2a', '#0f7a5c'],
+    hot: true,
+    badge: '热门',
     dl: [
       { name: '夸克网盘', meta: '解压密码: shiguang', url: 'https://pan.quark.cn/s/XXXX' },
       { name: '百度网盘', meta: '提取码: sg88', url: 'https://pan.baidu.com/s/XXXX' }
@@ -52,6 +54,8 @@ const SEED_GAMES = [
     category: '动作',
     desc: '西部题材开放世界，扮演亚瑟·摩根，在时代洪流中挣扎求生。',
     cover: ['#2a1c10', '#8a5a2b'],
+    hot: true,
+    badge: '热门',
     dl: [
       { name: '夸克网盘', meta: '解压密码: shiguang', url: 'https://pan.quark.cn/s/XXXX' },
       { name: '百度网盘', meta: '提取码: sg88', url: 'https://pan.baidu.com/s/XXXX' }

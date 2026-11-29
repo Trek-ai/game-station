@@ -188,15 +188,17 @@ function renderList(games) {
     return;
   }
   games.forEach(function (g) {
+    var c0 = (g.cover && g.cover[0]) || '#1a1a1a';
+    var c1 = (g.cover && g.cover[1]) || '#333333';
     var cover = g.coverImage
       ? '<img src="' + esc(g.coverImage) + '" alt="">'
-      : '<div class="thumb" style="background:linear-gradient(135deg,' + esc(g.cover[0]) + ',' + esc(g.cover[1]) + ')"></div>';
+      : '<div class="thumb" style="background:linear-gradient(135deg,' + esc(c0) + ',' + esc(c1) + ')"></div>';
     var card = document.createElement('div');
     card.className = 'game-card';
     card.innerHTML = cover +
       '<div class="gc-body">' +
         '<div class="gc-title">' + esc(g.title) + ' <span class="gc-ver">' + esc(g.version) + '</span></div>' +
-        '<div class="gc-meta">' + esc(g.category) + (g.hot ? ' · 热门' : '') + ' · ' + g.dl.length + ' 网盘</div>' +
+        '<div class="gc-meta">' + esc(g.category) + (g.hot ? ' · 热门' : '') + ' · ' + ((g.dl && g.dl.length) || 0) + ' 网盘</div>' +
       '</div>' +
       '<div class="gc-actions">' +
         '<button class="btn btn-sm">编辑</button>' +
