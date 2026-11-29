@@ -1,17 +1,6 @@
-# 运行时数据（server.js 会自动生成）
-data/games.json
-
-# 用户上传的封面
-covers/
-
 # 依赖与临时
 node_modules/
 tmp/
 
-# 临时截图
-*.png
-*.jpg
-*.jpeg
-
-# 管理口令配置（server.js 会自动生成，含默认口令）
+# 管理口令配置（含口令，绝不进库）
 data/config.json

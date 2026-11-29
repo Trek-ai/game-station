@@ -343,7 +343,9 @@ function esc(s) {
 }
 function safeUrl(u) {
   u = String(u == null ? '' : u).trim();
+  if (!u) return '#';
   if (/^(https?:\/\/|\/|\.\/|\.\.\/|#)/i.test(u)) return esc(u);
+  if (u.indexOf(':') === -1) return esc(u); // 相对路径（如 covers/x.jpg）
   return '#';
 }
 function coverStyle(cover) {
@@ -399,7 +401,7 @@ function render() {
 
 async function loadGames() {
   try {
-    const res = await fetch('/api/games');
+    const res = await fetch('games.json');
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const arr = await res.json();
     games = (Array.isArray(arr) ? arr : []).map(norm);

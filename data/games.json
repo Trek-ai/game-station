@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "示例游戏一",
+    "name": "示例游戏一",
+    "version": "v1.0",
+    "category": "示例",
+    "desc": "这是示例数据，正式游戏待上架。",
+    "badge": "示例",
+    "hot": true,
+    "cover": [
+      "#1a2f2a",
+      "#0f7a5c"
+    ],
+    "coverImage": "",
+    "dl": [
+      {
+        "name": "网盘占位",
+        "url": "#",
+        "meta": "示例链接"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "示例游戏二",
+    "name": "示例游戏二",
+    "version": "v1.0",
+    "category": "示例",
+    "desc": "这是示例数据，正式游戏待上架。",
+    "badge": "示例",
+    "hot": true,
+    "cover": [
+      "#2a1c10",
+      "#8a5a2b"
+    ],
+    "coverImage": "",
+    "dl": [
+      {
+        "name": "网盘占位",
+        "url": "#",
+        "meta": "示例链接"
+      }
+    ]
+  }
+]
