@@ -375,11 +375,11 @@ function coverInner(g) {
 }
 function cardHTML(g) {
   const dlCount = (g.dl && g.dl.length) || 0;
-  const tags = [g.category, dlCount + ' 网盘'].filter(function (t) { return t; });
+  const tags = [dlCount + ' 网盘'].filter(function (t) { return t; });
   return '<a class="card reveal" href="#" data-id="' + g.id + '">' +
     '<div class="card-cover" style="' + coverStyle(g.cover) + '">' +
     coverInner(g) +
-    '<span class="card-badge">' + esc(g.badge || g.category || '') + '</span></div>' +
+    '<span class="card-badge">' + esc(g.badge || '') + '</span></div>' +
     '<div class="card-body"><div class="card-title"><span>' + esc(g.title) + '</span></div>' +
     '<div class="card-desc">' + esc(g.desc) + '</div>' +
     '<div class="card-meta">' + tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</div></div></a>';
