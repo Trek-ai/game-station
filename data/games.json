@@ -1,45 +1,221 @@
 [
   {
     "id": 1,
-    "title": "示例游戏一",
-    "name": "示例游戏一",
-    "version": "v1.0",
-    "category": "示例",
-    "desc": "这是示例数据，正式游戏待上架。",
-    "badge": "示例",
+    "title": "战神4",
+    "name": "战神4",
+    "version": "",
+    "category": "动作",
+    "desc": "奎托斯携子闯入北欧神话世界，一镜到底的硬核动作与半开放探索，重启系列的扛鼎之作。",
+    "badge": "北欧神话",
     "hot": true,
     "cover": [
-      "#1a2f2a",
-      "#0f7a5c"
+      "#2a1a10",
+      "#c98a2b"
     ],
-    "coverImage": "",
+    "coverImage": "covers/gow4.jpg",
     "dl": [
       {
-        "name": "网盘占位",
-        "url": "#",
-        "meta": "示例链接"
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/96f28b03b8a3",
+        "meta": "GOW4-v1.0.13"
       }
     ]
   },
   {
     "id": 2,
-    "title": "示例游戏二",
-    "name": "示例游戏二",
-    "version": "v1.0",
-    "category": "示例",
-    "desc": "这是示例数据，正式游戏待上架。",
-    "badge": "示例",
+    "title": "鬼泣5",
+    "name": "鬼泣5 全DLC版",
+    "version": "",
+    "category": "动作",
+    "desc": "卡普空招牌动作游戏，尼禄、但丁与V三人可玩，华丽连招与高速战斗的极致爽感。",
+    "badge": "全DLC",
+    "hot": true,
+    "cover": [
+      "#2a1414",
+      "#c93a3a"
+    ],
+    "coverImage": "covers/dmc5.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/aea6f4c6bd2c",
+        "meta": "DMC5-全DLC"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "生化危机4重制版",
+    "name": "生化危机4 重制版",
+    "version": "",
+    "category": "射击",
+    "desc": "里昂营救总统之女的经典冒险全面重制，恐怖生存与越肩射击的教科书。",
+    "badge": "重制",
+    "hot": true,
+    "cover": [
+      "#1a2a24",
+      "#2e8f6a"
+    ],
+    "coverImage": "covers/re4.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/ab441f42a81f",
+        "meta": "RE4-Build21521672"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "骑马与砍杀2",
+    "name": "骑马与砍杀2 霸主",
+    "version": "",
+    "category": "策略",
+    "desc": "中世纪沙盒史诗，招兵买马、攻城略地、经商联姻，自由书写你的霸主之路。",
+    "badge": "沙盒",
+    "hot": true,
+    "cover": [
+      "#2a1e12",
+      "#b5854a"
+    ],
+    "coverImage": "covers/bannerlord.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/ef017fb81062",
+        "meta": "Bannerlord-v1.2.12"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "反恐精英2",
+    "name": "反恐精英2 全DLC",
+    "version": "",
+    "category": "射击",
+    "desc": "Valve 招牌竞技射击，新引擎重制后的 CS:GO 正统续作，全球最热门的对战 FPS 之一。",
+    "badge": "竞技",
+    "hot": true,
+    "cover": [
+      "#1a2430",
+      "#3d6db5"
+    ],
+    "coverImage": "covers/cs2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/2b1efc8da7c6",
+        "meta": "CS2-v1.5.7-全DLC"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "GTA5",
+    "name": "GTA5 传承版",
+    "version": "",
+    "category": "动作",
+    "desc": "洛圣都三主角犯罪冒险，自由探索、飙车、抢劫，开放世界标杆之作。",
+    "badge": "开放世界",
+    "hot": true,
+    "cover": [
+      "#1a2430",
+      "#3d6db5"
+    ],
+    "coverImage": "covers/gta5.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/ae69edb6afa8",
+        "meta": "GTA5-v1.68"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "荒野大镖客2",
+    "name": "荒野大镖客2",
+    "version": "",
+    "category": "动作",
+    "desc": "亚瑟·摩根与范德林德帮在时代洪流中的最后岁月，叙事与细节的巅峰西部史诗。",
+    "badge": "西部",
     "hot": true,
     "cover": [
       "#2a1c10",
       "#8a5a2b"
     ],
-    "coverImage": "",
+    "coverImage": "covers/rdr2.jpg",
     "dl": [
       {
-        "name": "网盘占位",
-        "url": "#",
-        "meta": "示例链接"
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/980f893f1ef7",
+        "meta": "RDR2-v1491"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "博德之门3",
+    "name": "博德之门3 全DLC",
+    "version": "",
+    "category": "角色扮演",
+    "desc": "基于龙与地下城规则的CRPG巅峰，自由选择与队友羁绊交织的奇幻冒险。",
+    "badge": "全DLC",
+    "hot": true,
+    "cover": [
+      "#241a2a",
+      "#7a4db5"
+    ],
+    "coverImage": "covers/bg3.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/d4eed5694ddc",
+        "meta": "BG3-v4.1.1-全DLC"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "极限竞速地平线5",
+    "name": "极限竞速地平线5 全DLC",
+    "version": "",
+    "category": "竞速",
+    "desc": "墨西哥开放世界竞速嘉年华，数百辆真实车辆与壮丽风景的驾驶狂欢。",
+    "badge": "全DLC",
+    "hot": true,
+    "cover": [
+      "#2a1a10",
+      "#e08a2b"
+    ],
+    "coverImage": "covers/fh5.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/2c327c734676",
+        "meta": "FH5-v1.685-全DLC"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "尼尔机械纪元",
+    "name": "尼尔机械纪元 年度版",
+    "version": "",
+    "category": "角色扮演",
+    "desc": "2B与9S的末世之旅，动作与剧情交织，多周目叙事的名作。",
+    "badge": "年度版",
+    "hot": true,
+    "cover": [
+      "#1e2430",
+      "#5a7a9a"
+    ],
+    "coverImage": "covers/nier.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/f0836ab26325",
+        "meta": "Nier-年度版"
       }
     ]
   }
