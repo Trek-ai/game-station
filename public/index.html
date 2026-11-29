@@ -385,15 +385,15 @@ function render() {
 
 async function loadGames() {
   try {
-    const res = await fetch('games.json');
+    const res = await fetch('games.json?v=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const arr = await res.json();
     games = (Array.isArray(arr) ? arr : []).map(norm);
   } catch (e) {
     console.error('加载游戏数据失败：', e);
     games = [];
-    renderGrid(allGrid, [], '数据加载失败，请稍后重试');
-    filterHint.textContent = '数据加载失败';
+    renderGrid(allGrid, [], '数据加载失败，请检查网络后刷新重试');
+    filterHint.textContent = '数据加载失败（' + (e && e.message ? e.message : '未知错误') + '）';
     return;
   }
   render();
