@@ -218,5 +218,27 @@
         "meta": "欧卡2 中文免安装 解压版 v1.60.1.0s"
       }
     ]
+  },
+  {
+    "id": 11,
+    "title": "黑神话：悟空",
+    "name": "黑神话：悟空",
+    "version": "",
+    "category": "动作",
+    "desc": "国产动作RPG里程碑，化身齐天大圣以棍法与七十二变迎战神魔，重走西游之路。",
+    "badge": "国产之光",
+    "hot": true,
+    "cover": [
+      "#1a1208",
+      "#d4a017"
+    ],
+    "coverImage": "covers/wukong.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/6ee384f2a75f",
+        "meta": "黑神话悟空HSHWK"
+      }
+    ]
   }
 ]
