@@ -122,12 +122,6 @@
     position: relative; z-index: 1; font-family: var(--font-display); font-size: 30px; font-weight: 800;
     letter-spacing: -0.5px; color: rgba(255,255,255,0.94); text-shadow: 0 1px 8px rgba(0,0,0,0.25);
   }
-  .card-badge {
-    position: absolute; top: 11px; left: 11px; z-index: 2; padding: 3px 10px; border-radius: 6px;
-    font-size: 11px; font-weight: 700; letter-spacing: 0.4px;
-    background: rgba(255,255,255,0.9); color: var(--accent-ink);
-    border: 1px solid rgba(0,0,0,0.05);
-  }
   .card-body { padding: 15px 17px 17px; }
   .card-title {
     font-family: var(--font-display); font-size: 16px; font-weight: 700; margin-bottom: 6px;
@@ -253,9 +247,6 @@
   .dl-btn .arrow { display: inline-block; transition: transform .3s var(--ease); }
   .dl-btn:hover .arrow { transform: translateX(4px); }
 
-  /* 徽标轻微浮入 */
-  .card-badge { transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
-  .card:hover .card-badge { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,0,0,0.12); }
 
   @media (max-width: 640px) {
     .nav-search { display: none; }
@@ -401,7 +392,7 @@ function cardHTML(g) {
   return '<a class="card reveal" href="#" data-id="' + g.id + '">' +
     '<div class="card-cover" style="' + coverStyle(g.cover) + '">' +
     coverInner(g) +
-    '<span class="card-badge">' + esc(g.badge || '') + '</span></div>' +
+    '</div>' +
     '<div class="card-body"><div class="card-title"><span>' + esc(g.title) + '</span></div>' +
     '<div class="card-desc">' + esc(g.desc) + '</div>' +
     '<div class="card-meta">' + tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</div></div></a>';
