@@ -240,6 +240,7 @@ const server = http.createServer(async function (req, res) {
     if (pathname === '/admin' || pathname === '/admin.html') { sendFile(res, path.join(PUBLIC_DIR, 'admin.html')); return; }
     if (pathname === '/api/games') { sendJson(res, ensureDataFile()); return; }
     if (pathname === '/games.json') { sendJson(res, loadGames()); return; }
+    if (pathname === '/favicon.svg') { sendFile(res, path.join(PUBLIC_DIR, pathname.slice(1))); return; }
     if (pathname.indexOf('/covers/') === 0) {
       const file = path.basename(pathname.slice('/covers/'.length));
       if (!file || file === '..') { sendText(res, 400, 'Bad Request'); return; }
