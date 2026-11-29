@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="bgA" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#2f8a6b"/>
-      <stop offset="1" stop-color="#143b32"/>
+      <stop offset="1" stop-color="#0f2f27"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <path d="M0 34 Q16 20 32 20 T64 34 L64 0 L0 0 Z" fill="#ffffff" fill-opacity="0.07"/>
-  <circle cx="50" cy="14" r="3" fill="#d9b26a"/>
-  <text x="32" y="45.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="33" font-weight="800" fill="#ffffff" text-anchor="middle">拾</text>
+  <rect width="64" height="64" rx="16" fill="url(#bgA)"/>
+  <circle cx="21" cy="49" r="3" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="33" cy="51" r="2.2" fill="#ffffff" fill-opacity="0.6"/>
+  <path d="M23 47 L35 36 L29 26 L44 16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="45" cy="14" r="9.5" fill="#f3d27a" fill-opacity="0.22"/>
+  <circle cx="45" cy="14" r="5" fill="#f3d27a"/>
+  <circle cx="45" cy="14" r="2.2" fill="#fff" fill-opacity="0.9"/>
 </svg>
