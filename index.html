@@ -208,15 +208,54 @@
   .empty { grid-column: 1 / -1; padding: 52px 20px; text-align: center; color: var(--text-3); font-size: 14px; }
 
   /* 滚动渐显 */
-  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
-  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal { opacity: 0; transform: translateY(30px) scale(0.985); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+  .reveal.visible { opacity: 1; transform: translateY(0) scale(1); }
 
-  /* Hero 入场 */
-  @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
-  .anim-hero { animation: rise .8s var(--ease) both; }
-  .anim-hero.d1 { animation-delay: .05s; }
-  .anim-hero.d2 { animation-delay: .15s; }
-  .anim-hero.d3 { animation-delay: .25s; }
+  /* Hero 入场：逐行上浮 + 轻微位移 */
+  @keyframes rise { from { opacity: 0; transform: translateY(28px); filter: blur(4px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+  .anim-hero { animation: rise .9s var(--ease) both; }
+  .anim-hero.d1 { animation-delay: .08s; }
+  .anim-hero.d2 { animation-delay: .2s; }
+  .anim-hero.d3 { animation-delay: .32s; }
+
+  /* 卡片封面图：扫光 + 渐入 */
+  @keyframes cardShine {
+    0% { transform: translateX(-120%) skewX(-12deg); }
+    100% { transform: translateX(220%) skewX(-12deg); }
+  }
+  .card-cover::after {
+    content: ""; position: absolute; top: 0; left: 0; width: 55%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
+    z-index: 3; pointer-events: none; transform: translateX(-120%) skewX(-12deg);
+    opacity: 0;
+  }
+  .card:hover .card-cover::after { opacity: 1; animation: cardShine .9s var(--ease); }
+
+  /* 卡片整体：更细腻的悬浮 + 阴影扩散 */
+  .card { will-change: transform; }
+  .card:hover {
+    transform: translateY(-6px) scale(1.012);
+    box-shadow: 0 24px 56px rgba(20, 24, 30, 0.13), 0 4px 14px rgba(20, 24, 30, 0.06);
+  }
+
+  /* 封面图缓速 Ken Burns 效果 */
+  .card-cover .cover-img { transition: transform .8s var(--ease); }
+  .card:hover .card-cover .cover-img { transform: scale(1.08); }
+
+  /* 下载按钮涟漪 + 箭头位移 */
+  .dl-btn { position: relative; overflow: hidden; }
+  .dl-btn::after {
+    content: ""; position: absolute; inset: 0; border-radius: 8px;
+    background: rgba(255,255,255,0.35); opacity: 0;
+    transform: scale(0.6); transition: opacity .3s var(--ease), transform .4s var(--ease);
+  }
+  .dl-btn:hover::after { opacity: 1; transform: scale(1); }
+  .dl-btn .arrow { display: inline-block; transition: transform .3s var(--ease); }
+  .dl-btn:hover .arrow { transform: translateX(4px); }
+
+  /* 徽标轻微浮入 */
+  .card-badge { transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+  .card:hover .card-badge { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,0,0,0.12); }
 
   @media (max-width: 640px) {
     .nav-search { display: none; }
@@ -240,13 +279,6 @@
   <div class="nav-inner">
     <a class="brand" href="#"><span class="brand-mark">拾</span><span>拾光游戏站</span></a>
     <ul class="nav-links">
-      <li><a class="nav-link" href="#all">全部游戏</a></li>
-      <li class="nav-search">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-        <input type="text" placeholder="搜索游戏…" id="searchInput">
-      </li>
-    </ul>
-      </li>
       <li><a class="nav-link" href="#all">全部游戏</a></li>
       <li class="nav-search">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
@@ -422,7 +454,7 @@ function openModal(id) {
   modalDl.innerHTML = (g.dl || []).map(function (d, i) {
     return '<div class="dl-group"><div class="dl-label">下载方式 ' + (i + 1) + '</div>' +
       '<div class="dl-row"><div class="dl-info"><div class="name">' + esc(d.name || '') + '</div><div class="meta">' + esc(d.meta || '') + '</div></div>' +
-      '<a class="dl-btn ' + (i === 0 ? 'primary' : '') + '" href="' + safeUrl(d.url || '#') + '" target="_blank" rel="noopener">前往下载</a></div></div>';
+      '<a class="dl-btn ' + (i === 0 ? 'primary' : '') + '" href="' + safeUrl(d.url || '#') + '" target="_blank" rel="noopener">前往下载 <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></div></div>';
   }).join('');
   backdrop.classList.add('open');
   document.body.style.overflow = 'hidden';
