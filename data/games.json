@@ -89,28 +89,6 @@
   },
   {
     "id": 5,
-    "title": "反恐精英2",
-    "name": "反恐精英2 全DLC",
-    "version": "",
-    "category": "射击",
-    "desc": "Valve 招牌竞技射击，新引擎重制后的 CS:GO 正统续作，全球最热门的对战 FPS 之一。",
-    "badge": "竞技",
-    "hot": true,
-    "cover": [
-      "#1a2430",
-      "#3d6db5"
-    ],
-    "coverImage": "covers/cs2.jpg",
-    "dl": [
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/2b1efc8da7c6",
-        "meta": "CS2-v1.5.7-全DLC"
-      }
-    ]
-  },
-  {
-    "id": 6,
     "title": "GTA5",
     "name": "GTA5 传承版",
     "version": "",
@@ -132,7 +110,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 6,
     "title": "荒野大镖客2",
     "name": "荒野大镖客2",
     "version": "",
@@ -154,7 +132,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 7,
     "title": "博德之门3",
     "name": "博德之门3 全DLC",
     "version": "",
@@ -176,7 +154,7 @@
     ]
   },
   {
-    "id": 9,
+    "id": 8,
     "title": "极限竞速地平线5",
     "name": "极限竞速地平线5 全DLC",
     "version": "",
@@ -198,7 +176,7 @@
     ]
   },
   {
-    "id": 10,
+    "id": 9,
     "title": "尼尔机械纪元",
     "name": "尼尔机械纪元 年度版",
     "version": "",
@@ -216,6 +194,28 @@
         "name": "夸克网盘",
         "url": "https://pan.quark.cn/s/f0836ab26325",
         "meta": "Nier-年度版"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "欧洲卡车模拟2",
+    "name": "欧卡2 中文免安装 解压版",
+    "version": "",
+    "category": "模拟",
+    "desc": "驾驶卡车穿行欧洲大陆，拉货、经营车队、看风景，最治愈的模拟驾驶体验。",
+    "badge": "解压版",
+    "hot": true,
+    "cover": [
+      "#1a2430",
+      "#3d6db5"
+    ],
+    "coverImage": "covers/ets2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/61dfd65f2b7f",
+        "meta": "欧卡2 中文免安装 解压版 v1.60.1.0s"
       }
     ]
   }
