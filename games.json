@@ -460,5 +460,225 @@
         "meta": "艾尔登法环 黄金树幽影 v1.16.1"
       }
     ]
+  },
+  {
+    "id": 22,
+    "title": "霍格沃茨之遗",
+    "name": "霍格沃茨之遗 完整版",
+    "version": "",
+    "category": "角色扮演",
+    "desc": "扮演霍格沃茨学生，自由探索魔法世界，习得咒语、驯服神奇生物，揭开古老秘密的开放世界RPG。",
+    "badge": "魔法世界",
+    "hot": true,
+    "cover": [
+      "#1a1408",
+      "#8a6a2a"
+    ],
+    "coverImage": "covers/hogwarts.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/d368a5fe7db3",
+        "meta": "霍格沃茨之遗 Build.15069070 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "卧龙：苍天陨落",
+    "name": "卧龙：苍天陨落",
+    "version": "",
+    "category": "动作",
+    "desc": "三国暗黑奇幻动作游戏，仁王团队打造，化解与处决为核心的爽快战斗，征战乱世群雄。",
+    "badge": "三国暗黑",
+    "hot": true,
+    "cover": [
+      "#1a0a0a",
+      "#c03030"
+    ],
+    "coverImage": "covers/wolong.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/961d267390a1",
+        "meta": "卧龙：苍天陨落 v1.303 豪华中文版 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "消逝的光芒2：重装上阵版",
+    "name": "消逝的光芒2：重装上阵版",
+    "version": "",
+    "category": "动作冒险",
+    "desc": "丧尸末日开放世界跑酷生存，昼夜循环下抉择改变城市命运，重装上阵版含全DLC终极内容。",
+    "badge": "丧尸跑酷",
+    "hot": true,
+    "cover": [
+      "#14100a",
+      "#d08020"
+    ],
+    "coverImage": "covers/dyinglight2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/c8ee94cb33a6",
+        "meta": "消逝的光芒2 v1.30 终极版 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "对马岛之魂：导演剪辑版",
+    "name": "对马岛之魂：导演剪辑版",
+    "version": "",
+    "category": "动作冒险",
+    "desc": "扮演武士境井仁，为守护对马岛与蒙古大军周旋，黑泽明美学开放世界，导演剪辑版含壹岐岛DLC。",
+    "badge": "武士史诗",
+    "hot": true,
+    "cover": [
+      "#0a140a",
+      "#c0d0c0"
+    ],
+    "coverImage": "covers/ghostoftsushima.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/1486df282df9",
+        "meta": "对马岛之魂 导演剪辑版 V1053.7 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "战神5：诸神黄昏",
+    "name": "战神5：诸神黄昏",
+    "version": "",
+    "category": "动作",
+    "desc": "奎托斯与阿特柔斯面对诸神黄昏，北欧神话终章，一镜到底的史诗动作冒险。",
+    "badge": "诸神黄昏",
+    "hot": true,
+    "cover": [
+      "#1a1410",
+      "#c98a2b"
+    ],
+    "coverImage": "covers/gowragnarok.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/b692d8338a3a",
+        "meta": "战神5 诸神黄昏 v1.0.668.5700 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "地平线：西之绝境",
+    "name": "地平线：西之绝境 完整版",
+    "version": "",
+    "category": "动作角色扮演",
+    "desc": "埃洛伊深入险峻西部禁域，狩猎机械巨兽、揭开旧世秘密，开放世界动作冒险完整版。",
+    "badge": "机械狩猎",
+    "hot": true,
+    "cover": [
+      "#0a1410",
+      "#40c070"
+    ],
+    "coverImage": "covers/horizonfw.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/19dd24ea4b2e",
+        "meta": "地平线 西之绝境 v1.5.80.0 完整版"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "怪物猎人：世界",
+    "name": "怪物猎人：世界 冰原",
+    "version": "",
+    "category": "动作",
+    "desc": "狩猎巨兽的动作共斗，多样武器与生态系统，冰原DLC带来全新区域与大师级挑战。",
+    "badge": "狩猎共斗",
+    "hot": true,
+    "cover": [
+      "#1a1408",
+      "#c0a060"
+    ],
+    "coverImage": "covers/mhw.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/47ba08d47dd3",
+        "meta": "怪物猎人世界 v15.23 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "生化危机8：村庄",
+    "name": "生化危机8：村庄",
+    "version": "",
+    "category": "射击",
+    "desc": "伊森为寻女儿闯入诡异村庄，第一人称生存恐怖，狼人、吸血鬼与母神米兰达的噩梦。",
+    "badge": "生存恐怖",
+    "hot": true,
+    "cover": [
+      "#0a0a14",
+      "#8030c0"
+    ],
+    "coverImage": "covers/re8.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/6cd0801a0bff",
+        "meta": "生化危机8 村庄 v20260203 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "森林之子",
+    "name": "森林之子",
+    "version": "",
+    "category": "生存",
+    "desc": "在偏远荒岛搜寻失踪富豪，建造、狩猎、抵御食人族，多人联机生存恐怖。",
+    "badge": "荒岛生存",
+    "hot": true,
+    "cover": [
+      "#0a1408",
+      "#c0c080"
+    ],
+    "coverImage": "covers/sotf.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/4358844bcb78",
+        "meta": "森林之子 Build.03102025"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "城市天际线2",
+    "name": "城市天际线2",
+    "version": "",
+    "category": "模拟经营",
+    "desc": "从零规划一座真实运转的现代都市，精细交通、经济与居民模拟，城建玩家的终极沙盒。",
+    "badge": "城建模拟",
+    "hot": true,
+    "cover": [
+      "#141820",
+      "#4090c0"
+    ],
+    "coverImage": "covers/cities2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/d626be8bf883",
+        "meta": "城市天际线2 v1.1.5f1 单机版"
+      }
+    ]
   }
 ]

@@ -306,6 +306,156 @@
       "links": [
         "https://pan.quark.cn/s/88a760aad28e"
       ]
+    },
+    {
+      "title": "霍格沃茨之遗",
+      "name": "霍格沃茨之遗 完整版",
+      "steam": "Hogwarts Legacy",
+      "aliases": [
+        "霍格沃茨之遗",
+        "Hogwarts Legacy",
+        "霍格沃茨",
+        "霍格華茲"
+      ],
+      "coverImage": "covers/hogwarts.jpg",
+      "links": [
+        "https://pan.quark.cn/s/d368a5fe7db3"
+      ]
+    },
+    {
+      "title": "卧龙：苍天陨落",
+      "name": "卧龙：苍天陨落",
+      "steam": "Wo Long: Fallen Dynasty",
+      "aliases": [
+        "卧龙",
+        "Wo Long",
+        "苍天陨落",
+        "卧龙苍天陨落"
+      ],
+      "coverImage": "covers/wolong.jpg",
+      "links": [
+        "https://pan.quark.cn/s/961d267390a1"
+      ]
+    },
+    {
+      "title": "消逝的光芒2：重装上阵版",
+      "name": "消逝的光芒2：重装上阵版",
+      "steam": "Dying Light 2",
+      "aliases": [
+        "消逝的光芒2",
+        "Dying Light 2",
+        "消光2",
+        "重装上阵版"
+      ],
+      "coverImage": "covers/dyinglight2.jpg",
+      "links": [
+        "https://pan.quark.cn/s/c8ee94cb33a6"
+      ]
+    },
+    {
+      "title": "对马岛之魂：导演剪辑版",
+      "name": "对马岛之魂：导演剪辑版",
+      "steam": "Ghost of Tsushima DIRECTOR'S CUT",
+      "aliases": [
+        "对马岛之魂",
+        "Ghost of Tsushima",
+        "对马岛",
+        "对马之魂"
+      ],
+      "coverImage": "covers/ghostoftsushima.jpg",
+      "links": [
+        "https://pan.quark.cn/s/1486df282df9"
+      ]
+    },
+    {
+      "title": "战神5：诸神黄昏",
+      "name": "战神5：诸神黄昏",
+      "steam": "God of War Ragnarök",
+      "aliases": [
+        "战神5",
+        "诸神黄昏",
+        "God of War Ragnarok",
+        "战神诸神黄昏"
+      ],
+      "coverImage": "covers/gowragnarok.jpg",
+      "links": [
+        "https://pan.quark.cn/s/b692d8338a3a"
+      ]
+    },
+    {
+      "title": "地平线：西之绝境",
+      "name": "地平线：西之绝境 完整版",
+      "steam": "Horizon Forbidden West",
+      "aliases": [
+        "地平线西之绝境",
+        "Horizon Forbidden West",
+        "西之绝境",
+        "西部禁域"
+      ],
+      "coverImage": "covers/horizonfw.jpg",
+      "links": [
+        "https://pan.quark.cn/s/19dd24ea4b2e"
+      ]
+    },
+    {
+      "title": "怪物猎人：世界",
+      "name": "怪物猎人：世界 冰原",
+      "steam": "Monster Hunter: World",
+      "aliases": [
+        "怪物猎人世界",
+        "Monster Hunter World",
+        "怪猎世界",
+        "MHW",
+        "冰原"
+      ],
+      "coverImage": "covers/mhw.jpg",
+      "links": [
+        "https://pan.quark.cn/s/47ba08d47dd3"
+      ]
+    },
+    {
+      "title": "生化危机8：村庄",
+      "name": "生化危机8：村庄",
+      "steam": "Resident Evil Village",
+      "aliases": [
+        "生化危机8",
+        "Resident Evil Village",
+        "生化8",
+        "村庄"
+      ],
+      "coverImage": "covers/re8.jpg",
+      "links": [
+        "https://pan.quark.cn/s/6cd0801a0bff"
+      ]
+    },
+    {
+      "title": "森林之子",
+      "name": "森林之子",
+      "steam": "Sons Of The Forest",
+      "aliases": [
+        "森林之子",
+        "Sons Of The Forest",
+        "SOTF"
+      ],
+      "coverImage": "covers/sotf.jpg",
+      "links": [
+        "https://pan.quark.cn/s/4358844bcb78"
+      ]
+    },
+    {
+      "title": "城市天际线2",
+      "name": "城市天际线2",
+      "steam": "Cities: Skylines II",
+      "aliases": [
+        "城市天际线2",
+        "Cities Skylines 2",
+        "天际线2",
+        "都市天际线2"
+      ],
+      "coverImage": "covers/cities2.jpg",
+      "links": [
+        "https://pan.quark.cn/s/d626be8bf883"
+      ]
     }
   ]
 }
