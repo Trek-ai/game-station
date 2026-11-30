@@ -1,0 +1,232 @@
+{
+  "updated": "2026-11-30",
+  "games": [
+    {
+      "title": "战神4",
+      "name": "战神4",
+      "steam": "God of War",
+      "aliases": [
+        "GOW4",
+        "GOW",
+        "God of War",
+        "战神",
+        "GOW4-v1.0.13"
+      ],
+      "coverImage": "covers/gow4.jpg",
+      "links": [
+        "https://pan.quark.cn/s/96f28b03b8a3"
+      ]
+    },
+    {
+      "title": "鬼泣5",
+      "name": "鬼泣5 全DLC版",
+      "steam": "Devil May Cry 5",
+      "aliases": [
+        "DMC5",
+        "Devil May Cry 5",
+        "鬼泣五",
+        "DMC5-全DLC"
+      ],
+      "coverImage": "covers/dmc5.jpg",
+      "links": [
+        "https://pan.quark.cn/s/aea6f4c6bd2c"
+      ]
+    },
+    {
+      "title": "生化危机4重制版",
+      "name": "生化危机4 重制版",
+      "steam": "Resident Evil 4",
+      "aliases": [
+        "RE4",
+        "Resident Evil 4",
+        "生化危机4",
+        "生化危机四",
+        "Biohazard 4",
+        "RE4-Build"
+      ],
+      "coverImage": "covers/re4.jpg",
+      "links": [
+        "https://pan.quark.cn/s/ab441f42a81f"
+      ]
+    },
+    {
+      "title": "骑马与砍杀2",
+      "name": "骑马与砍杀2 霸主",
+      "steam": "Mount & Blade II Bannerlord",
+      "aliases": [
+        "骑砍2",
+        "Bannerlord",
+        "Mount & Blade 2",
+        "骑马与砍杀二",
+        "Mount & Blade II"
+      ],
+      "coverImage": "covers/bannerlord.jpg",
+      "links": [
+        "https://pan.quark.cn/s/ef017fb81062"
+      ]
+    },
+    {
+      "title": "GTA5",
+      "name": "GTA5 传承版",
+      "steam": "Grand Theft Auto V",
+      "aliases": [
+        "GTA V",
+        "侠盗猎车手5",
+        "Grand Theft Auto 5",
+        "侠盗猎车手五",
+        "GTA5-v1"
+      ],
+      "coverImage": "covers/gta5.jpg",
+      "links": [
+        "https://pan.quark.cn/s/ae69edb6afa8"
+      ]
+    },
+    {
+      "title": "荒野大镖客2",
+      "name": "荒野大镖客2",
+      "steam": "Red Dead Redemption 2",
+      "aliases": [
+        "RDR2",
+        "Red Dead Redemption 2",
+        "荒野大镖客二"
+      ],
+      "coverImage": "covers/rdr2.jpg",
+      "links": [
+        "https://pan.quark.cn/s/980f893f1ef7"
+      ]
+    },
+    {
+      "title": "博德之门3",
+      "name": "博德之门3 全DLC",
+      "steam": "Baldur's Gate 3",
+      "aliases": [
+        "BG3",
+        "Baldur's Gate 3",
+        "博德之门三"
+      ],
+      "coverImage": "covers/bg3.jpg",
+      "links": [
+        "https://pan.quark.cn/s/d4eed5694ddc"
+      ]
+    },
+    {
+      "title": "极限竞速地平线5",
+      "name": "极限竞速地平线5 全DLC",
+      "steam": "Forza Horizon 5",
+      "aliases": [
+        "FH5",
+        "Forza Horizon 5",
+        "地平线5"
+      ],
+      "coverImage": "covers/fh5.jpg",
+      "links": [
+        "https://pan.quark.cn/s/2c327c734676"
+      ]
+    },
+    {
+      "title": "尼尔机械纪元",
+      "name": "尼尔机械纪元 年度版",
+      "steam": "NieR:Automata",
+      "aliases": [
+        "NieR Automata",
+        "尼尔",
+        "NieR",
+        "Nier"
+      ],
+      "coverImage": "covers/nier.jpg",
+      "links": [
+        "https://pan.quark.cn/s/f0836ab26325"
+      ]
+    },
+    {
+      "title": "欧洲卡车模拟2",
+      "name": "欧卡2 中文免安装 解压版",
+      "steam": "Euro Truck Simulator 2",
+      "aliases": [
+        "欧卡2",
+        "ETS2",
+        "Euro Truck Simulator 2",
+        "欧洲卡车模拟二"
+      ],
+      "coverImage": "covers/ets2.jpg",
+      "links": [
+        "https://pan.quark.cn/s/61dfd65f2b7f"
+      ]
+    },
+    {
+      "title": "黑神话：悟空",
+      "name": "黑神话：悟空",
+      "steam": "Black Myth: Wukong",
+      "aliases": [
+        "黑神话悟空",
+        "Black Myth Wukong",
+        "悟空",
+        "Wukong"
+      ],
+      "coverImage": "covers/wukong.jpg",
+      "links": [
+        "https://pan.quark.cn/s/6ee384f2a75f"
+      ]
+    },
+    {
+      "title": "七龙珠 电光炸裂！ZERO",
+      "name": "七龙珠 电光炸裂！ZERO",
+      "steam": "Dragon Ball Sparking ZERO",
+      "aliases": [
+        "七龙珠 电光炸裂",
+        "Dragon Ball Sparking",
+        "龙珠"
+      ],
+      "coverImage": "",
+      "links": []
+    },
+    {
+      "title": "看门狗2",
+      "name": "看门狗2",
+      "steam": "Watch Dogs 2",
+      "aliases": [
+        "Watch_Dogs2",
+        "Watch Dogs 2",
+        "看门狗"
+      ],
+      "coverImage": "",
+      "links": []
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "name": "塞尔达传说：旷野之息",
+      "steam": "The Legend of Zelda Breath of the Wild",
+      "aliases": [
+        "塞尔达",
+        "旷野之息",
+        "Zelda",
+        "BotW"
+      ],
+      "coverImage": "",
+      "links": []
+    },
+    {
+      "title": "潜行者2：切尔诺贝利之心",
+      "name": "潜行者2：切尔诺贝利之心",
+      "steam": "S.T.A.L.K.E.R. 2 Heart of Chornobyl",
+      "aliases": [
+        "潜行者2",
+        "STALKER 2",
+        "Stalker2"
+      ],
+      "coverImage": "",
+      "links": []
+    },
+    {
+      "title": "深空当铺：可能是偷的",
+      "name": "深空当铺：可能是偷的",
+      "steam": "Probably Stolen",
+      "aliases": [
+        "深空当铺",
+        "Probably Stolen"
+      ],
+      "coverImage": "",
+      "links": []
+    }
+  ]
+}

@@ -240,5 +240,115 @@
         "meta": "黑神话悟空HSHWK"
       }
     ]
+  },
+  {
+    "title": "七龙珠 电光炸裂！ZERO",
+    "name": "七龙珠 电光炸裂！ZERO",
+    "version": "",
+    "category": "格斗",
+    "desc": "龙珠系列超高速3D对战，操控悟空贝吉塔等经典角色，在毁天灭地的必杀技中重现热血名场面。",
+    "badge": "龙珠系列",
+    "hot": true,
+    "cover": [
+      "#1a2a3a",
+      "#f0a020"
+    ],
+    "coverImage": "covers/dragonball-zero.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/f036c6fab736",
+        "meta": "七龙珠 电光炸裂！ v20260421 全DLC（28.8GB）"
+      }
+    ],
+    "id": 12
+  },
+  {
+    "title": "看门狗2",
+    "name": "看门狗2",
+    "version": "",
+    "category": "动作冒险",
+    "desc": "扮演黑客马可仕加入 DedSec，黑入旧金山全城电子设备，潜行、枪战与跑酷交织的开放世界。",
+    "badge": "黑客开放世界",
+    "hot": true,
+    "cover": [
+      "#0a1a2a",
+      "#3ad7a0"
+    ],
+    "coverImage": "covers/watchdogs2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/c684c7b772d3",
+        "meta": "看门狗2 v1.17（40GB）"
+      }
+    ],
+    "id": 13
+  },
+  {
+    "title": "塞尔达传说：旷野之息",
+    "name": "塞尔达传说：旷野之息",
+    "version": "",
+    "category": "动作冒险",
+    "desc": "任天堂开放世界神作，林克苏醒于海拉鲁大陆，风火雷电皆为武器，自由探索每一寸土地。",
+    "badge": "开放世界神作",
+    "hot": true,
+    "cover": [
+      "#2a3a1a",
+      "#c0d060"
+    ],
+    "coverImage": "covers/zelda-botw.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/0763ba5be712",
+        "meta": "塞尔达传说：旷野之息 v1.9.0 免安装PC移植版"
+      }
+    ],
+    "id": 14
+  },
+  {
+    "title": "潜行者2：切尔诺贝利之心",
+    "name": "潜行者2：切尔诺贝利之心",
+    "version": "",
+    "category": "射击",
+    "desc": "深入切尔诺贝利封锁区，在异常现象与致命神器间求生，每一次选择都决定命运走向。",
+    "badge": "废土生存",
+    "hot": true,
+    "cover": [
+      "#1a2a1a",
+      "#8ac040"
+    ],
+    "coverImage": "covers/stalker2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/420d7116e8aa",
+        "meta": "潜行者2：切尔诺贝利之心 v2.1.0 全DLC整合"
+      }
+    ],
+    "id": 15
+  },
+  {
+    "title": "深空当铺：可能是偷的",
+    "name": "深空当铺：可能是偷的",
+    "version": "",
+    "category": "模拟经营",
+    "desc": "赛博朋克空间站经营模拟，制造交易来路不明的货物，在各方势力间周旋，为生计突破底线。",
+    "badge": "赛博朋克经营",
+    "hot": true,
+    "cover": [
+      "#1a0a2a",
+      "#c060f0"
+    ],
+    "coverImage": "covers/probably-stolen.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/17c773f62474",
+        "meta": "深空当铺：可能是偷的 v100 REV12 全DLC"
+      }
+    ],
+    "id": 16
   }
 ]
