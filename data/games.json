@@ -350,5 +350,115 @@
       }
     ],
     "id": 16
+  },
+  {
+    "id": 17,
+    "title": "赛博朋克2077",
+    "name": "赛博朋克2077 终极版",
+    "version": "",
+    "category": "角色扮演",
+    "desc": "夜之城开放世界RPG，义体改造与雇佣兵生涯，剧情走向由你的选择决定，终极版含全DLC与边缘使者联动内容。",
+    "badge": "夜之城",
+    "hot": true,
+    "cover": [
+      "#0a0a14",
+      "#f7e600"
+    ],
+    "coverImage": "covers/cyberpunk2077.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/680578208387",
+        "meta": "赛博朋克2077 终极版 v2.5HF 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "只狼：影逝二度",
+    "name": "只狼：影逝二度 豪华版",
+    "version": "",
+    "category": "动作",
+    "desc": "宫崎英高式硬核动作，义手钩爪与拼刀弹反，战国忍者为复仇孤身赴死，全DLC豪华中文版。",
+    "badge": "拼刀弹反",
+    "hot": true,
+    "cover": [
+      "#1a1410",
+      "#c0a060"
+    ],
+    "coverImage": "covers/sekiro.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/e1072e4a82c2",
+        "meta": "只狼：影逝二度 v1.06 豪华中文版"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "死亡搁浅：导演剪辑版",
+    "name": "死亡搁浅：导演剪辑版",
+    "version": "",
+    "category": "动作冒险",
+    "desc": "小岛秀夫开放世界，独自运送货物连接破碎的美国，导演剪辑版剧情与装备更完整。",
+    "badge": "小岛秀夫",
+    "hot": true,
+    "cover": [
+      "#0e1418",
+      "#4a6fa5"
+    ],
+    "coverImage": "covers/deathstranding.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/d970e02e5594",
+        "meta": "死亡搁浅 导演剪辑版 v1.004"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "仁王2",
+    "name": "仁王2 完整版",
+    "version": "",
+    "category": "动作",
+    "desc": "战国暗黑动作RPG，妖怪化与残心系统，多武器流派硬核挑战，完整版含全DLC。",
+    "badge": "战国暗黑",
+    "hot": true,
+    "cover": [
+      "#180a0a",
+      "#c04030"
+    ],
+    "coverImage": "covers/nioh2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/50626983b052",
+        "meta": "仁王2 v1.28.08 完整版"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "艾尔登法环",
+    "name": "艾尔登法环 黄金树幽影",
+    "version": "",
+    "category": "动作角色扮演",
+    "desc": "宫崎英高×乔治·R·R·马丁，开放世界魂系，辽阔交界地自由探索，含黄金树幽影DLC。",
+    "badge": "黄金树",
+    "hot": true,
+    "cover": [
+      "#1a1208",
+      "#c9a45c"
+    ],
+    "coverImage": "covers/eldenring.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/88a760aad28e",
+        "meta": "艾尔登法环 黄金树幽影 v1.16.1"
+      }
+    ]
   }
 ]

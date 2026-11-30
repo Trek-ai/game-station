@@ -227,6 +227,85 @@
       ],
       "coverImage": "",
       "links": []
+    },
+    {
+      "title": "赛博朋克2077",
+      "name": "赛博朋克2077 终极版",
+      "steam": "Cyberpunk 2077",
+      "aliases": [
+        "赛博朋克2077",
+        "Cyberpunk 2077",
+        "赛博朋克",
+        "2077",
+        "赛博朋克2077-终极版"
+      ],
+      "coverImage": "covers/cyberpunk2077.jpg",
+      "links": [
+        "https://pan.quark.cn/s/680578208387"
+      ]
+    },
+    {
+      "title": "只狼：影逝二度",
+      "name": "只狼：影逝二度 豪华版",
+      "steam": "Sekiro: Shadows Die Twice",
+      "aliases": [
+        "只狼",
+        "Sekiro",
+        "Shadows Die Twice",
+        "只狼影逝二度",
+        "影逝二度"
+      ],
+      "coverImage": "covers/sekiro.jpg",
+      "links": [
+        "https://pan.quark.cn/s/e1072e4a82c2"
+      ]
+    },
+    {
+      "title": "死亡搁浅：导演剪辑版",
+      "name": "死亡搁浅：导演剪辑版",
+      "steam": "Death Stranding Director's Cut",
+      "aliases": [
+        "死亡搁浅",
+        "Death Stranding",
+        "导演剪辑版",
+        "死亡搁浅导演剪辑版"
+      ],
+      "coverImage": "covers/deathstranding.jpg",
+      "links": [
+        "https://pan.quark.cn/s/d970e02e5594"
+      ]
+    },
+    {
+      "title": "仁王2",
+      "name": "仁王2 完整版",
+      "steam": "Nioh 2",
+      "aliases": [
+        "仁王2",
+        "Nioh 2",
+        "仁王二",
+        "Nioh2",
+        "仁王2完整版"
+      ],
+      "coverImage": "covers/nioh2.jpg",
+      "links": [
+        "https://pan.quark.cn/s/50626983b052"
+      ]
+    },
+    {
+      "title": "艾尔登法环",
+      "name": "艾尔登法环 黄金树幽影",
+      "steam": "Elden Ring",
+      "aliases": [
+        "艾尔登法环",
+        "Elden Ring",
+        "黄金树幽影",
+        "老头环",
+        "艾尔登"
+      ],
+      "coverImage": "covers/eldenring.jpg",
+      "links": [
+        "https://pan.quark.cn/s/88a760aad28e"
+      ]
     }
   ]
 }
