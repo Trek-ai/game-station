@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "games": [
     {
       "title": "战神4",
@@ -455,6 +455,79 @@
       "coverImage": "covers/cities2.jpg",
       "links": [
         "https://pan.quark.cn/s/d626be8bf883"
+      ]
+    },
+    {
+      "title": "生化危机2：重制版",
+      "name": "生化危机2：重制版",
+      "steam": "Resident Evil 2",
+      "aliases": [
+        "生化危机2",
+        "Resident Evil 2",
+        "生化2重制",
+        "RE2"
+      ],
+      "coverImage": "covers/re2remake.jpg",
+      "links": [
+        "https://pan.quark.cn/s/5c4f5d158c93"
+      ]
+    },
+    {
+      "title": "神界：原罪2",
+      "name": "神界：原罪2 终极版",
+      "steam": "Divinity: Original Sin 2",
+      "aliases": [
+        "神界原罪2",
+        "Divinity Original Sin 2",
+        "原罪2",
+        "DOS2"
+      ],
+      "coverImage": "covers/divinity2.jpg",
+      "links": [
+        "https://pan.quark.cn/s/d03399ffe773"
+      ]
+    },
+    {
+      "title": "仁王：完整版",
+      "name": "仁王：完整版",
+      "steam": "Nioh: Complete Edition",
+      "aliases": [
+        "仁王1",
+        "Nioh",
+        "Nioh Complete Edition",
+        "仁王"
+      ],
+      "coverImage": "covers/nioh1.jpg",
+      "links": [
+        "https://pan.quark.cn/s/00a4ce8ff19c"
+      ]
+    },
+    {
+      "title": "全面战争：三国",
+      "name": "全面战争：三国 豪华版",
+      "steam": "Total War: THREE KINGDOMS",
+      "aliases": [
+        "全战三国",
+        "Total War Three Kingdoms",
+        "三国全面战争"
+      ],
+      "coverImage": "covers/tw3k.jpg",
+      "links": [
+        "https://pan.quark.cn/s/9909ffdf7391"
+      ]
+    },
+    {
+      "title": "黑道圣徒：重启版",
+      "name": "黑道圣徒：重启版",
+      "steam": "Saints Row",
+      "aliases": [
+        "黑道圣徒",
+        "Saints Row",
+        "黑道圣徒重启"
+      ],
+      "coverImage": "covers/saintsrow.jpg",
+      "links": [
+        "https://pan.quark.cn/s/6aab87f42b18"
       ]
     }
   ]

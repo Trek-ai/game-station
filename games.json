@@ -680,5 +680,115 @@
         "meta": "城市天际线2 v1.1.5f1 单机版"
       }
     ]
+  },
+  {
+    "id": 32,
+    "title": "生化危机2：重制版",
+    "name": "生化危机2：重制版",
+    "version": "",
+    "category": "射击",
+    "desc": "里昂与克莱尔在浣熊市警局求生，RE引擎重制的经典生存恐怖，步步惊心的丧尸围城。",
+    "badge": "生存恐怖",
+    "hot": true,
+    "cover": [
+      "#0a0a14",
+      "#a01818"
+    ],
+    "coverImage": "covers/re2remake.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/5c4f5d158c93",
+        "meta": "生化危机2 重制版 23.5GB"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "神界：原罪2",
+    "name": "神界：原罪2 终极版",
+    "version": "",
+    "category": "角色扮演",
+    "desc": "回合制CRPG天花板，元素互动与自由剧情，四人小队在绿维珑大陆书写自己的传奇。",
+    "badge": "CRPG神作",
+    "hot": true,
+    "cover": [
+      "#14100a",
+      "#c09a40"
+    ],
+    "coverImage": "covers/divinity2.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/d03399ffe773",
+        "meta": "神界原罪2 决定版 V1.0.12"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "仁王：完整版",
+    "name": "仁王：完整版",
+    "version": "",
+    "category": "动作",
+    "desc": "以战国为舞台的硬核动作RPG，多武器流派与妖怪化，完整版含全部DLC章节。",
+    "badge": "战国动作",
+    "hot": true,
+    "cover": [
+      "#0a1418",
+      "#4080a0"
+    ],
+    "coverImage": "covers/nioh1.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/00a4ce8ff19c",
+        "meta": "仁王1 v1.24.8 完整版"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "全面战争：三国",
+    "name": "全面战争：三国 豪华版",
+    "version": "",
+    "category": "策略",
+    "desc": "三国题材回合制战略，招募名将、运筹帷幄，实时战场演绎万人厮杀，全DLC豪华版。",
+    "badge": "三国策略",
+    "hot": true,
+    "cover": [
+      "#1a0a0a",
+      "#c05030"
+    ],
+    "coverImage": "covers/tw3k.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/9909ffdf7391",
+        "meta": "全面战争三国 v1.7.8 全DLC"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "黑道圣徒：重启版",
+    "name": "黑道圣徒：重启版",
+    "version": "",
+    "category": "动作冒险",
+    "desc": "在沙漠都市圣托伊莱索白手起家，荒诞火爆的开放世界犯罪动作，含13个DLC。",
+    "badge": "开放世界",
+    "hot": true,
+    "cover": [
+      "#14080a",
+      "#c020a0"
+    ],
+    "coverImage": "covers/saintsrow.jpg",
+    "dl": [
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/6aab87f42b18",
+        "meta": "黑道圣徒 重启版 v1.6.1 含13DLC"
+      }
+    ]
   }
 ]
